@@ -15,3 +15,5 @@ in the template helpers
     return mf('lineItem.productName');
   },
 ```
+
+thanks for @wallslide for this idea
