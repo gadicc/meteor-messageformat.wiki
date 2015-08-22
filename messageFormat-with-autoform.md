@@ -16,4 +16,4 @@ in the template helpers
   },
 ```
 
-thanks for @wallslide for this idea
+thanks to @wallslide for this idea
